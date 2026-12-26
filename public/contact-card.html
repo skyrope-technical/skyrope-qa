@@ -12,7 +12,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <meta name="theme-color" content="#0d1b2e">
-<meta name="description" content="Skyrope Doha — Contact & Free Quote. IRATA-certified rope access & facade maintenance, Qatar.">
+<meta name="description" content="Skyrope Doha — Contact & Free Quote. Rope access & facade maintenance by IRATA-certified technicians, Qatar.">
 <title>سكاي روب الدوحة | Skyrope — Contact · Doha, Qatar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,7 +59,7 @@ const LANG = {
   en: {
     dir:'ltr',
     font:"'Manrope',system-ui,sans-serif",
-    heroTag:'IRATA Certified · Doha, Qatar',
+    heroTag:'IRATA-Certified Technicians · Doha, Qatar',
     heroTitle1:'Access The',
     heroTitle2:'Inaccessible.',
     heroSub:'Rope access · Facade cleaning · Maintenance at height — one accountable vendor across Doha’s skyline.',
@@ -87,12 +87,12 @@ const LANG = {
     waMsg:(svc,bldg,note)=>`Hi Skyrope, I'd like a free quote.\n\nService: ${svc}${bldg?`\nBuilding / Location: ${bldg}`:''}${note?`\nNotes: ${note}`:''}\n\nPlease contact me with availability.`,
     qrHint:'Scan to open this page on your phone',
     footer1:'Skyrope · Doha, Qatar',
-    footer2:'IRATA-Certified Rope Access · Safety First',
+    footer2:'IRATA-Certified Technicians · Safety First',
   },
   ar: {
     dir:'rtl',
     font:"'Noto Sans Arabic',Tahoma,sans-serif",
-    heroTag:'معتمد IRATA · الدوحة، قطر',
+    heroTag:'فنيون معتمدون من IRATA · الدوحة، قطر',
     heroTitle1:'الوصول إلى',
     heroTitle2:'ما لا يمكن الوصول إليه.',
     heroSub:'الوصول بالحبال · تنظيف الواجهات · الصيانة على الارتفاعات — مورّد واحد مسؤول عبر أفق الدوحة.',
@@ -120,7 +120,7 @@ const LANG = {
     waMsg:(svc,bldg,note)=>`السلام عليكم سكاي روب،\nأرغب بعرض سعر مجاني.\n\nالخدمة: ${svc}${bldg?`\nالمبنى / الموقع: ${bldg}`:''}${note?`\nملاحظات: ${note}`:''}\n\nأرجو التواصل معي.`,
     qrHint:'امسح الرمز لفتح هذه الصفحة على هاتفك',
     footer1:'سكاي روب · الدوحة، قطر',
-    footer2:'وصول حبلي معتمد من IRATA · السلامة أولاً',
+    footer2:'فنيون معتمدون من IRATA · السلامة أولاً',
   }
 };
 
@@ -132,7 +132,7 @@ function makeVCard(){
     `TEL;TYPE=CELL:${PHONE}`,
     `EMAIL;TYPE=WORK:${EMAIL_ADR}`,`URL:${WEB_URL}`,
     'ADR;TYPE=WORK:;;Zone 35\\, Street 232\\, Building 209\\, Floor 2\\, Room 2;Doha;;;Qatar',
-    'NOTE:IRATA-certified rope access · facade cleaning · maintenance at height · Doha Qatar',
+    'NOTE:Rope access by IRATA-certified technicians · facade cleaning · maintenance at height · Doha Qatar',
     'END:VCARD'].join('\r\n');
 }
 function triggerDownload(content,mime,filename){
